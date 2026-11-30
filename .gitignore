@@ -3,3 +3,4 @@ dist/
 coverage/
 .env.example
 *.log
+config.bat
